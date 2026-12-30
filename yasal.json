@@ -1,0 +1,1038 @@
+{
+ "surum": "2026-12-30",
+ "onay": "2026-12-30",
+ "belgeler": [
+  {
+   "id": "sozlesme",
+   "ad": "Kullanıcı Sözleşmesi",
+   "kisa": "Uygulamayı kullanma kuralları, hakların ve sorumluluklar",
+   "tarih": "30 Aralık 2026",
+   "ozet": [
+    "Tercih Robotu bağımsız bir uygulamadır; ÖSYM’nin ya da bir kamu kurumunun resmî uygulaması değildir.",
+    "Tahmin ve simülasyonlar yol gösterir, yerleşme garantisi vermez. Tercihini yalnızca ÖSYM’nin sisteminde yaparsın.",
+    "En az 18 yaşında olmalı, bilgilerini doğru girmeli ve sohbette saygılı davranmalısın.",
+    "Hesabını istediğin an silebilirsin. Tüketici olarak yasal hakların her zaman saklıdır."
+   ],
+   "bolumler": [
+    {
+     "ad": "Taraflar ve konu",
+     "ic": [
+      "Bu sözleşme, uygulamanın geliştiricisi ve yayıncısı **Hasan Artan** (“biz”) ile uygulamayı kullanan kişi (“sen”) arasındadır. Uygulamanın kullanım koşullarını, tarafların hak ve yükümlülüklerini düzenler.",
+      {
+       "ad": "Hizmeti sunan",
+       "satir": [
+        [
+         "Ad",
+         "Hasan Artan (geliştirici ve yayıncı)"
+        ],
+        [
+         "E-posta",
+         "kpsstercihrobotuhelp@gmail.com"
+        ],
+        [
+         "Uygulama",
+         "KPSS Atama & Tercih Robotu (kısaca “Tercih Robotu”)"
+        ]
+       ]
+      },
+      "Sözleşmenin ekleri olan **Topluluk Kuralları** ile **Pro Üyelik ve Ön Bilgilendirme** bu sözleşmenin parçasıdır. **KVKK Aydınlatma Metni** ve **Gizlilik Politikası** sözleşme değildir; seni bilgilendirmek için hazırlanmıştır, bu yüzden senden “kabul” istenmez."
+     ]
+    },
+    {
+     "ad": "Tanımlar",
+     "ic": [
+      {
+       "liste": [
+        "**Uygulama:** KPSS Atama & Tercih Robotu mobil uygulaması ve tercihrobotu.github.io sitesi.",
+        "**Simülasyon:** Puanını belgeyle doğrulayan kullanıcıların tercih listelerine göre yapılan, gerçek yerleştirmeyi taklit eden hesaplama.",
+        "**Tahmin:** Geçmiş dönem verilerine dayanan taban puan ve yerleşme olasılığı hesapları.",
+        "**Pro:** Ücretli ek özellikler.",
+        "**Kullanıcı içeriği:** Sohbete, desteğe ya da profiline yazdıkların ve yüklediklerin."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Sözleşmenin kurulması",
+     "ic": [
+      "Sözleşme, hesap açtıktan sonra uygulamada gösterilen onay kutusunu işaretleyip devam ettiğinde kurulur. Onayladığın metnin sürümü ve onay zamanı kaydedilir. Metnin güncel hâline uygulamada **Yasal metinler** bölümünden her zaman ulaşabilirsin.",
+      "Onay vermezsen hesabını kullanamazsın; dilersen aynı ekrandan çıkış yapabilir ya da hesabını silebilirsin."
+     ]
+    },
+    {
+     "ad": "Hizmetin kapsamı",
+     "ic": [
+      "Uygulama sana şunları sunar:",
+      {
+       "liste": [
+        "ÖSYM’nin yayımladığı kılavuz ve yerleştirme sonuçlarından derlenen kadro, kontenjan, taban ve tavan puan bilgileri,",
+        "tercih listesi hazırlama, yerleşme simülasyonu ve tahminler,",
+        "aynı meslekten adayların sohbet odaları,",
+        "resmî kaynaklardan toplanan kamu ilanları (Kadro Radarı),",
+        "uygulama içi destek ve isteğe bağlı Pro özellikleri."
+       ]
+      },
+      "Uygulama üzerinden ÖSYM’ye ya da başka bir kuruma tercih, başvuru veya ücret iletilmez."
+     ]
+    },
+    {
+     "ad": "Resmî olmama ve bilgilerin doğruluğu",
+     "ic": [
+      "Uygulama bağımsızdır. **ÖSYM, T.C. Sağlık Bakanlığı ya da başka bir kamu kurumunun resmî uygulaması değildir**; bu kurumlarla ortaklık, temsil ya da onay ilişkisi yoktur.",
+      "Verileri özenle derleriz; buna rağmen aktarım hatası ya da gecikme olabilir. Bir bilgi resmî kaynakla çelişirse **resmî kaynak geçerlidir**. Tercih yapmadan önce kılavuzu, özel şartları ve tarihleri ÖSYM’nin sitesinden kontrol etmelisin.",
+      "Kadro Radarı’ndaki ilanlar resmî kaynaklardan otomatik toplanır; özetleri yazılım ve yapay zekâ yardımıyla çıkarılır ve hata içerebilir. Başvurudan önce ilanın aslını okumalısın."
+     ]
+    },
+    {
+     "ad": "Tahmin ve simülasyonların niteliği",
+     "ic": [
+      {
+       "liste": [
+        "Simülasyona yalnızca puanını belgeyle doğrulayan kullanıcılar katılır; gerçek adayların tamamını temsil etmez.",
+        "Tahminler geçmiş verilere dayanır. Kontenjan, aday sayısı ve tercihler her dönem değiştiği için gerçek sonuç farklı olabilir.",
+        "Hiçbir yüzde, sıra ya da “yerleşiyorsun” ifadesi **atama ya da yerleşme garantisi değildir**.",
+        "Tercih listenin içeriği ve sırası senin kararındır."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Hesabın",
+     "ic": [
+      {
+       "liste": [
+        "Uygulamayı kullanmak için **18 yaşını doldurmuş** olmalısın.",
+        "Meslek, puan ve memleket bilgilerini doğru girmelisin. Bu bilgiler simülasyonun güvenilirliği için sonradan değiştirilemez; hata yaptıysan destekten düzeltme isteyebilirsin.",
+        "Puan doğrulamak için yalnızca **sana ait, gerçek** ÖSYM sonuç belgesini yükleyebilirsin.",
+        "Hesabın kişiseldir; devredemez, satamaz ya da başkasına kullandıramazsın. Giriş bilgilerini korumak senin sorumluluğundadır. Hesabına izinsiz girildiğini düşünürsen bize hemen yaz."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Yasak kullanımlar",
+     "ic": [
+      "Aşağıdakileri yapamazsın:",
+      {
+       "liste": [
+        "sahte hesap, puan, belge ya da tercih listesi oluşturmak; simülasyonu yanıltmak,",
+        "uygulamadaki verileri otomatik yollarla toplamak, toplu kopyalamak ya da ticari amaçla kullanmak,",
+        "yazılımı kaynak koda dönüştürmeye çalışmak, güvenlik önlemlerini aşmak, sisteme aşırı yük bindirmek,",
+        "Pro özelliklerine ödeme yapmadan ulaşmaya çalışmak,",
+        "Topluluk Kuralları’na ya da yürürlükteki mevzuata aykırı davranmak."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Kullanıcı içeriği",
+     "ic": [
+      "Yazdığın içeriğin sorumluluğu sana aittir. İçeriğin sahibi sen kalırsın; yalnızca uygulamada gösterilebilmesi, saklanabilmesi ve denetlenebilmesi için bize ücretsiz, münhasır olmayan ve içerik uygulamada kaldığı sürece geçerli bir kullanım izni verirsin. İçeriğini reklamda kullanmayız, satmayız.",
+      "Hukuka ya da kurallara aykırı içeriği kaldırabiliriz. Haklarını ihlal eden bir içerik görürsen mesaja uzun basıp **Şikâyet et**’i kullanabilir ya da bize e-posta yazabilirsin; bildirimleri gecikmeden inceleriz."
+     ]
+    },
+    {
+     "ad": "Telif ve hak ihlali bildirimi",
+     "ic": [
+      "Uygulamadaki bir içeriğin telif hakkını, markanı, kişilik hakkını ya da özel hayatını ihlal ettiğini düşünüyorsan kpsstercihrobotuhelp@gmail.com adresine “Hak ihlali bildirimi” konusuyla yaz. Şunları ekle:",
+      {
+       "liste": [
+        "adın, soyadın ve sana ulaşabileceğimiz iletişim bilgin,",
+        "ihlal ettiğini düşündüğün içerik ve uygulamadaki yeri (mümkünse ekran görüntüsü),",
+        "hakkın sana ait olduğunu gösteren bilgi ya da belge."
+       ]
+      },
+      "Bildirimi aldıktan sonra en geç **üç gün** içinde inceleyip hukuka aykırı içeriği kaldırır ve sana sonucu bildiririz. İçeriği kaldırılan kullanıcı da aynı adresten itiraz edebilir."
+     ]
+    },
+    {
+     "ad": "E-posta ve bildirimler",
+     "ic": [
+      "E-postayı yalnızca hesap doğrulama ve şifre yenileme kodu göndermek ve sana yanıt vermek için kullanırız; **reklam e-postası ya da SMS göndermeyiz**. Telefon bildirimlerini tür tür kapatabilirsin."
+     ]
+    },
+    {
+     "ad": "Pro üyelik ve ödemeler",
+     "ic": [
+      "Pro’nun türleri, fiyatı, yenilenmesi, iptali, cayma ve iade koşulları **Pro Üyelik ve Ön Bilgilendirme** metninde yazar. Ödemeler Apple App Store ya da Google Play üzerinden alınır."
+     ]
+    },
+    {
+     "ad": "Fikri mülkiyet",
+     "ic": [
+      "Uygulamanın adı, logosu, KP-55 karakteri, tasarımı, yazılımı ve bizim ürettiğimiz tahmin, simülasyon ve istatistikler bize aittir. Sana, uygulamayı kendi cihazında kişisel ve ticari olmayan amaçla kullanman için devredilemez, geri alınabilir bir kullanım hakkı tanınır.",
+      "ÖSYM kılavuzları ve kamu ilanları kamuya açık resmî belgelerdir; kaynağı belirtilerek gösterilir. Kendi ekran görüntünü kişisel amaçla paylaşabilirsin."
+     ]
+    },
+    {
+     "ad": "Hizmetin sürekliliği",
+     "ic": [
+      "Uygulamayı kesintisiz sunmaya çalışırız; bakım, teknik arıza, hizmet sağlayıcılar ya da resmî kaynaklardaki aksaklıklar nedeniyle kesinti olabilir. Özellikleri geliştirebilir, değiştirebilir ya da sonlandırabiliriz. Ücretini ödediğin bir Pro özelliğini esaslı biçimde azaltan bir değişiklik yaparsak yasal hakların saklıdır."
+     ]
+    },
+    {
+     "ad": "Sorumluluk",
+     "ic": [
+      "Kanunun izin verdiği ölçüde; tahmin ve simülasyonlara dayanarak yaptığın tercihlerden, resmî kaynaktan kontrol edilmeyen bilgilerden, kaçırılan başvuru ya da tercih tarihlerinden ve bildirimlerin geç ulaşmasından ya da ulaşmamasından doğan zararlardan sorumlu tutulamayız.",
+      "Bu bölüm; **kastımızdan ya da ağır kusurumuzdan doğan sorumluluğu**, 6502 sayılı Tüketicinin Korunması Hakkında Kanun’dan ve 6698 sayılı Kişisel Verilerin Korunması Kanunu’ndan doğan haklarını sınırlamaz."
+     ]
+    },
+    {
+     "ad": "Hesabın askıya alınması ve kapatılması",
+     "ic": [
+      "Kurallara aykırılıkta ağırlığına göre içeriği kaldırabilir, seni uyarabilir, sohbette susturabilir, sohbetten uzaklaştırabilir ya da hesabını kapatabiliriz. Sahte belge, dolandırıcılık ya da başkalarını tehlikeye atma gibi ağır durumlar dışında önce uyarırız. Kararı haksız buluyorsan destekten ya da e-postayla itiraz edebilirsin; itirazını bir yönetici inceler.",
+      "Hesabını istediğin zaman **Profil → Hesabımı sil** adımıyla silebilirsin. Hesabı silmek mağaza aboneliğini iptal etmez."
+     ]
+    },
+    {
+     "ad": "Uygulama mağazalarına ilişkin hükümler",
+     "ic": [
+      "Bu sözleşme yalnızca seninle bizim aramızdadır; Apple ve Google sözleşmenin tarafı değildir. Uygulamadan, içeriğinden, bakımından ve desteğinden biz sorumluyuz.",
+      "Uygulamayı App Store’dan indirdiysen ayrıca:",
+      {
+       "liste": [
+        "Kullanım hakkın, Apple marka cihazlarında ve Apple Medya Hizmetleri Koşulları’ndaki kullanım kurallarıyla sınırlıdır; Aile Paylaşımı kuralları saklıdır.",
+        "Uygulama geçerli bir garantiye uymazsa Apple’a bildirebilirsin; Apple varsa satın alma bedelini iade eder. Kanunun izin verdiği ölçüde Apple’ın başka bir garanti yükümlülüğü yoktur.",
+        "Ürün sorumluluğu, mevzuata uygunluk, tüketicinin korunması, gizlilik ve fikri mülkiyet taleplerinin muhatabı Apple değil, biziz.",
+        "ABD ambargosu uygulanan bir ülkede bulunmadığını ve ABD’nin yasaklı ya da kısıtlı taraf listelerinde yer almadığını beyan edersin.",
+        "Uygulamayı kullanırken internet sağlayıcın gibi üçüncü tarafların koşullarına uymalısın.",
+        "Apple ve bağlı şirketleri bu sözleşmenin üçüncü taraf lehtarıdır ve sözleşmeyi sana karşı ileri sürebilir."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Değişiklikler",
+     "ic": [
+      "Sözleşmeyi hizmetteki ya da mevzuattaki değişiklikler nedeniyle güncelleyebiliriz. Haklarını etkileyen değişikliklerde uygulama açılırken yeni metni gösterir ve yeniden onayını isteriz. Kabul etmezsen hesabını silebilirsin; o güne kadar ödediğin Pro süresine ilişkin yasal hakların saklıdır."
+     ]
+    },
+    {
+     "ad": "Uygulanacak hukuk ve uyuşmazlıklar",
+     "ic": [
+      "Sözleşmeye Türkiye Cumhuriyeti hukuku uygulanır. Önce bize yazmanı öneririz; çoğu sorunu hızla çözeriz.",
+      "Tüketici olarak, parasal sınırlar dahilinde yerleşim yerindeki **Tüketici Hakem Heyeti**’ne, sınırı aşan uyuşmazlıklarda **Tüketici Mahkemesi**’ne başvurabilirsin. Mahkemeye başvurmadan önce arabuluculuk şartının arandığı durumlar saklıdır."
+     ]
+    },
+    {
+     "ad": "İletişim",
+     "ic": [
+      "Hasan Artan · kpsstercihrobotuhelp@gmail.com. Uygulamadan da **Destek ve iletişim** bölümünden yazabilirsin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aydinlatma",
+   "ad": "KVKK Aydınlatma Metni",
+   "kisa": "Hangi veriyi, neden, hangi hukuki sebeple işliyoruz",
+   "tarih": "30 Aralık 2026",
+   "ozet": [
+    "Bu metin 6698 sayılı Kanun’un 10. maddesi gereğince seni bilgilendirmek içindir; bir sözleşme değildir.",
+    "Verilerini hizmeti sunmak, puanını doğrulamak ve güvenliği sağlamak için işleriz. Satmayız, reklam için kullanmayız.",
+    "Sonuç belgen, inceleme bitince kalıcı olarak silinir.",
+    "Sunucularımız Almanya’dadır; bazı hizmet sağlayıcılar ABD’dedir."
+   ],
+   "bolumler": [
+    {
+     "ad": "Veri sorumlusu",
+     "ic": [
+      "Kişisel verilerinin veri sorumlusu **Hasan Artan**’dır.",
+      {
+       "ad": "İletişim",
+       "satir": [
+        [
+         "Ad",
+         "Hasan Artan (geliştirici ve yayıncı)"
+        ],
+        [
+         "E-posta",
+         "kpsstercihrobotuhelp@gmail.com"
+        ],
+        [
+         "Uygulama",
+         "KPSS Atama & Tercih Robotu (kısaca “Tercih Robotu”)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Hangi verini, neden ve hangi hukuki sebeple işliyoruz?",
+     "ic": [
+      "Her veri türü için amacı, 6698 sayılı Kanun’daki (KVKK) hukuki sebebi ve ne kadar tuttuğumuzu ayrı ayrı yazdık.",
+      {
+       "ad": "Hesap ve giriş",
+       "satir": [
+        [
+         "Veri",
+         "E-posta adresin, Apple ya da Google hesap kimliğin, şifrenin geri döndürülemez özeti, kullanıcı numaran"
+        ],
+        [
+         "Amaç",
+         "Hesabını açmak, girişini sağlamak, e-postanı doğrulamak"
+        ],
+        [
+         "Hukuki sebep",
+         "Sözleşmenin kurulması ve ifası (m. 5/2-c)"
+        ],
+        [
+         "Süre",
+         "Hesabın açık kaldığı sürece"
+        ]
+       ]
+      },
+      {
+       "ad": "Oturum ve cihaz",
+       "satir": [
+        [
+         "Veri",
+         "Giriş ve son kullanım zamanı, IP adresi, cihaz ve tarayıcı türü, uygulama sürümü"
+        ],
+        [
+         "Amaç",
+         "Hesabını güvende tutmak, izinsiz girişi önlemek, hataları gidermek, güncelleme uyarısı göstermek"
+        ],
+        [
+         "Hukuki sebep",
+         "Meşru menfaat (m. 5/2-f); mevzuatın gerektirdiği hâllerde hukuki yükümlülük (m. 5/2-ç)"
+        ],
+        [
+         "Süre",
+         "Oturum açık kaldığı sürece; sunucu kayıtları genellikle birkaç gün"
+        ]
+       ]
+      },
+      {
+       "ad": "Profil",
+       "satir": [
+        [
+         "Veri",
+         "Kullanıcı adı, meslek ya da meslekler, KPSS puanı ve türü, memleket (il), puanını gösterme tercihin"
+        ],
+        [
+         "Amaç",
+         "Sana uyan kadroları göstermek, sıralama ve simülasyon yapmak, sohbette seni tanıtmak"
+        ],
+        [
+         "Hukuki sebep",
+         "Sözleşmenin ifası (m. 5/2-c)"
+        ],
+        [
+         "Süre",
+         "Hesabın açık kaldığı sürece"
+        ]
+       ]
+      },
+      {
+       "ad": "Sonuç belgesi",
+       "satir": [
+        [
+         "Veri",
+         "Yüklediğin ÖSYM sonuç belgesi ve üzerindeki bilgiler: ad, soyad, puanlar, kapatmadıysan T.C. kimlik numaran"
+        ],
+        [
+         "Amaç",
+         "Yalnızca puanını doğrulamak; simülasyona ve sıralamaya sadece gerçek puanların girmesini sağlamak"
+        ],
+        [
+         "Hukuki sebep",
+         "Sözleşmenin ifası (m. 5/2-c) ve diğer adayların doğru sonuç görmesindeki meşru menfaat (m. 5/2-f)"
+        ],
+        [
+         "Süre",
+         "Başvurun onaylanınca ya da reddedilince belge **kalıcı olarak silinir**. Yalnızca sonuç, tarih ve varsa ret nedeni kalır"
+        ]
+       ]
+      },
+      {
+       "ad": "Tercih ve simülasyon",
+       "satir": [
+        [
+         "Veri",
+         "Tercih listen ve sıran, simülasyon sonuçların"
+        ],
+        [
+         "Amaç",
+         "Simülasyonu çalıştırmak, sonucunu göstermek, isimsiz istatistik üretmek"
+        ],
+        [
+         "Hukuki sebep",
+         "Sözleşmenin ifası (m. 5/2-c)"
+        ],
+        [
+         "Süre",
+         "Hesabın açık kaldığı sürece"
+        ]
+       ]
+      },
+      {
+       "ad": "Meslektaş sohbeti",
+       "satir": [
+        [
+         "Veri",
+         "Mesajların, yanıt ve etiketlerin, şikâyet ve engellemelerin, kural ihlali ve susturma kayıtların"
+        ],
+        [
+         "Amaç",
+         "Sohbeti çalıştırmak, hakaret, dolandırıcılık ve kötüye kullanımı önlemek"
+        ],
+        [
+         "Hukuki sebep",
+         "Sözleşmenin ifası (m. 5/2-c), meşru menfaat (m. 5/2-f)"
+        ],
+        [
+         "Süre",
+         "Hesabın açık kaldığı sürece. Bir mesajı silersen metni sunucudan da silinir"
+        ]
+       ]
+      },
+      {
+       "ad": "Destek",
+       "satir": [
+        [
+         "Veri",
+         "Yazışmaların, eklediğin fotoğraflar, konu ve değerlendirmen; gerekirse yöneticinin tuttuğu kısa not"
+        ],
+        [
+         "Amaç",
+         "Sorununu çözmek"
+        ],
+        [
+         "Hukuki sebep",
+         "Sözleşmenin ifası (m. 5/2-c), bir hakkın tesisi ve korunması (m. 5/2-e)"
+        ],
+        [
+         "Süre",
+         "Talebin kapanınca yazışma, en geç 24 saat içinde de fotoğraflar silinir. Konu, tarih ve değerlendirme kalır"
+        ]
+       ]
+      },
+      {
+       "ad": "Kadro Radarı ve bildirimler",
+       "satir": [
+        [
+         "Veri",
+         "Kaydettiğin ilanlar, hatırlatmaların, bildirim tercihlerin, cihazının bildirim anahtarı"
+        ],
+        [
+         "Amaç",
+         "İstediğin hatırlatma ve bildirimleri göndermek"
+        ],
+        [
+         "Hukuki sebep",
+         "Sözleşmenin ifası (m. 5/2-c). Bildirimler telefonunda verdiğin izne bağlıdır"
+        ],
+        [
+         "Süre",
+         "Hesabın açık kaldığı sürece; bildirimi kapatabilir, izni geri alabilirsin"
+        ]
+       ]
+      },
+      {
+       "ad": "Pro üyelik",
+       "satir": [
+        [
+         "Veri",
+         "Üyelik türü, başlangıç ve bitiş tarihi, mağazanın verdiği işlem numarası. Kart ve banka bilgin **bize ulaşmaz**"
+        ],
+        [
+         "Amaç",
+         "Pro’yu açmak, satın almanı doğrulamak ve geri yüklemek"
+        ],
+        [
+         "Hukuki sebep",
+         "Sözleşmenin ifası (m. 5/2-c), hukuki yükümlülük (m. 5/2-ç)"
+        ],
+        [
+         "Süre",
+         "Hesabın açık kaldığı sürece; mağazalar kendi kayıtlarını kendi politikalarına göre tutar"
+        ]
+       ]
+      },
+      {
+       "ad": "Onay ve yönetim kayıtları",
+       "satir": [
+        [
+         "Veri",
+         "Hangi metnin hangi sürümünü ne zaman onayladığın ya da okuduğun, hesabında yapılan yönetici işlemleri"
+        ],
+        [
+         "Amaç",
+         "Yükümlülüklerimizi yerine getirdiğimizi gösterebilmek, yönetici işlemlerini denetlemek"
+        ],
+        [
+         "Hukuki sebep",
+         "Hukuki yükümlülük (m. 5/2-ç), bir hakkın tesisi ve korunması (m. 5/2-e)"
+        ],
+        [
+         "Süre",
+         "Hesabın açık kaldığı sürece. Hesap silinince yönetici işlem kaydının seninle bağlantısı kesilir"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Açık rıza istemediğimiz için ayrı bir rıza metni yok",
+     "ic": [
+      "Yukarıdaki işlemler açık rızaya değil, Kanun’un 5. maddesindeki diğer sebeplere dayanır. Bu nedenle senden genel bir “açık rıza” almıyoruz. İleride rıza gerektiren bir işlem eklersek onu ayrıca anlatır, ayrıca ve özgürce seçebileceğin biçimde sorarız.",
+      "Uygulama özel nitelikli kişisel veri (sağlık, din, siyasi görüş gibi) istemez. Lütfen sohbette ve destekte bu tür bilgilerini paylaşma."
+     ]
+    },
+    {
+     "ad": "Verilerini nasıl topluyoruz?",
+     "ic": [
+      "Verilerin; senin girdiğin ve yüklediğin bilgilerden, uygulamayı kullanımından, Apple ve Google giriş hizmetlerinden ve mağazaların satın alma bildirimlerinden, tamamen ya da kısmen otomatik yollarla, elektronik ortamda toplanır."
+     ]
+    },
+    {
+     "ad": "Verilerini kimlere aktarıyoruz?",
+     "ic": [
+      "Verilerini satmayız, kiralamayız, reklam amacıyla paylaşmayız. Hizmeti sunabilmek için, gerektiği kadarını şu alıcılara aktarırız:",
+      {
+       "ad": "Hizmet sağlayıcılar",
+       "satir": [
+        [
+         "Supabase",
+         "Veritabanı, giriş ve dosya depolama. Uygulamadaki veriler burada tutulur. Sunucu: Frankfurt, Almanya"
+        ],
+        [
+         "Apple",
+         "Apple ile giriş, iPhone bildirimleri, App Store ödemeleri"
+        ],
+        [
+         "Google",
+         "Google ile giriş, Android bildirimleri, Google Play ödemeleri, doğrulama kodu e-postaları"
+        ],
+        [
+         "Expo (650 Industries, ABD)",
+         "Bildirimlerin iletilmesi. Yalnızca bildirim anahtarı ve bildirim metni"
+        ],
+        [
+         "RevenueCat (ABD)",
+         "Satın almanın doğrulanması. Yalnızca kullanıcı numaran ve satın alma kaydın"
+        ]
+       ]
+      },
+      "Mahkeme, savcılık ve yetkili kamu kurumlarının usulüne uygun taleplerinde, talebin kapsamıyla sınırlı bilgi paylaşılabilir."
+     ]
+    },
+    {
+     "ad": "Yurt dışına aktarım",
+     "ic": [
+      "Hizmet sağlayıcıların sunucuları Türkiye dışında olduğundan verilerin yurt dışına aktarılır. Aktarım yalnızca hizmetin teknik altyapısı için ve gerektiği kadar yapılır; sağlayıcılar verilerini kendi amaçları için kullanamaz. Kanun’un 9. maddesi kapsamındaki aktarım güvenceleri hakkında bizden ayrıntılı bilgi isteyebilirsin."
+     ]
+    },
+    {
+     "ad": "Otomatik değerlendirme",
+     "ic": [
+      "Simülasyon, taban tahmini ve “sana uygun” ilan eşleştirmesi otomatik hesaplanır; hakkında hukuki sonuç doğurmaz. Sohbette kurallara aykırı mesajlar otomatik engellenebilir, tekrarında geçici susturma uygulanabilir. Sonuca itiraz edersen bir yönetici inceler."
+     ]
+    },
+    {
+     "ad": "KVKK’daki hakların",
+     "ic": [
+      "Kanun’un 11. maddesi uyarınca bize başvurarak:",
+      {
+       "liste": [
+        "verilerinin işlenip işlenmediğini öğrenebilir, işlenmişse bilgi isteyebilirsin,",
+        "işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenebilirsin,",
+        "yurt içinde ya da yurt dışında kimlere aktarıldığını öğrenebilirsin,",
+        "eksik ya da yanlışsa düzeltilmesini isteyebilirsin,",
+        "Kanun’un 7. maddesindeki şartlarla silinmesini ya da yok edilmesini isteyebilirsin,",
+        "düzeltme ve silmenin, verinin aktarıldığı kişilere bildirilmesini isteyebilirsin,",
+        "yalnızca otomatik sistemlerle analiz sonucu aleyhine çıkan bir duruma itiraz edebilirsin,",
+        "kanuna aykırı işleme nedeniyle zarara uğrarsan giderilmesini isteyebilirsin."
+       ]
+      },
+      "Nasıl başvuracağın **KVKK Başvurusu** metninde yazar. En geç 30 gün içinde ücretsiz yanıtlarız. Yanıtı yetersiz bulursan yanıtı öğrendiğin tarihten itibaren 30 gün, her hâlde başvurundan itibaren 60 gün içinde Kişisel Verileri Koruma Kurulu’na şikâyet edebilirsin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gizlilik",
+   "ad": "Gizlilik Politikası",
+   "kisa": "Verilerini nasıl koruyoruz, kim neyi görüyor",
+   "tarih": "30 Aralık 2026",
+   "ozet": [
+    "Reklam yok, izleme yok, veri satışı yok.",
+    "Verilerin telefonunla sunucu arasında ve sunucuda şifreli tutulur.",
+    "Puanını gizleyebilir, hesabını tek adımda silebilirsin.",
+    "Kart bilgin bize hiç ulaşmaz."
+   ],
+   "bolumler": [
+    {
+     "ad": "Bu metin ne anlatıyor?",
+     "ic": [
+      "KVKK Aydınlatma Metni hangi veriyi neden işlediğimizi madde madde anlatır. Bu politika ise uygulamadaki gizlilik uygulamalarımızı günlük dille açıklar: kim neyi görür, nasıl korunur, nasıl kontrol edersin."
+     ]
+    },
+    {
+     "ad": "Yapmadıklarımız",
+     "ic": [
+      {
+       "liste": [
+        "Reklam göstermeyiz; reklam kimliğini (IDFA / AAID) kullanmayız.",
+        "Seni başka uygulama ve sitelerde izlemeyiz; üçüncü taraf analiz aracı kullanmayız.",
+        "Verilerini satmayız, kiralamayız.",
+        "Konumuna, rehberine ve mikrofonuna erişmeyiz.",
+        "Mesajlarını ve belgelerini yapay zekâ eğitmek için kullanmayız."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Diğer kullanıcılar neyi görür?",
+     "ic": [
+      {
+       "ad": "Görünen",
+       "satir": [
+        [
+         "Her zaman",
+         "Kullanıcı adın, mesleğin, memleketin, puanının doğrulanıp doğrulanmadığı ve sohbete yazdıkların"
+        ],
+        [
+         "İstersen",
+         "Puanın. Profil ya da menüden “Puanım görünsün” seçeneğini kapatınca gizlenir"
+        ],
+        [
+         "İsimsiz",
+         "Tercihlerin; “bu kadroyu 14 kişi yazdı” gibi yalnızca toplam sayı olarak"
+        ]
+       ]
+      },
+      "**Hiç görünmeyen:** e-posta adresin, sonuç belgen, tercih listen, destek yazışmaların, kaydettiğin ilanlar ve üyelik bilgilerin."
+     ]
+    },
+    {
+     "ad": "Yöneticiler neyi görür?",
+     "ic": [
+      "Uygulamayı yöneten kişiler; destek vermek, belge incelemek ve sohbeti denetlemek için hesap bilgilerini, sohbet mesajlarını, destek yazışmalarını ve inceleme sürerken belgeni görebilir. Yönetim paneli Face ID, parmak izi ya da cihaz parolasıyla açılır ve yapılan işlemler kayda geçer. Şifreni kimse göremez."
+     ]
+    },
+    {
+     "ad": "Verilerin şifreleniyor mu?",
+     "ic": [
+      "Evet:",
+      {
+       "liste": [
+        "**Yolda:** Telefonun ile sunucu arasındaki bütün bağlantılar TLS (HTTPS) ile şifrelenir.",
+        "**Sunucuda:** Veritabanı ve yüklenen dosyalar, barındırma sağlayıcımız tarafından AES-256 ile şifreli diskte tutulur.",
+        "**Şifren:** Geri döndürülemez biçimde (bcrypt özeti) saklanır; biz dahil kimse okuyamaz.",
+        "**Belgeler:** Herkese kapalı depodadır; yalnızca incelemede, kısa süre geçerli özel bağlantıyla açılır.",
+        "**Erişim:** Veritabanı kuralları her kullanıcının yalnızca kendi özel verisine ulaşmasına izin verir."
+       ]
+      },
+      "Sohbet ve destek yazışmaları **uçtan uca şifreli değildir**; denetim ve destek için yöneticiler okuyabilir. Bu nedenle kimlik numarası, adres, banka bilgisi gibi bilgilerini yazma.",
+      "Hiçbir sistem yüzde yüz güvenli değildir. Verilerini etkileyen bir ihlal olursa Kanun’un 12. maddesi uyarınca Kişisel Verileri Koruma Kurulu’na ve sana en kısa sürede bildiririz."
+     ]
+    },
+    {
+     "ad": "Sonuç belgen",
+     "ic": [
+      "Belgeyi yalnızca puanını doğrulamak için isteriz; çünkü simülasyon ve sıralama ancak gerçek puanlarla anlamlıdır. Yüklemek zorunda değilsin; doğrulamadan da kadroları inceleyebilir, liste yapabilirsin.",
+      {
+       "liste": [
+        "Yüklemeden önce T.C. kimlik numaranı kapatabilirsin; puan türün ve puanın okunsun yeter.",
+        "Belgeyi yalnızca inceleyen yönetici görür.",
+        "Onay ya da ret verilince belge kalıcı olarak silinir, kopyası tutulmaz."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Telefonundaki izinler",
+     "ic": [
+      {
+       "ad": "İzinler",
+       "satir": [
+        [
+         "Bildirimler",
+         "İstersen açarsın; tür tür kapatabilirsin"
+        ],
+        [
+         "Fotoğraflar",
+         "Yalnızca destek mesajına fotoğraf eklerken. Sonuç belgeni telefonun dosya seçicisiyle kendin seçersin"
+        ],
+        [
+         "Kamera",
+         "Yalnızca destek mesajına fotoğraf çekerken"
+        ],
+        [
+         "Face ID / parmak izi",
+         "Yalnızca yöneticilerin panel kilidi için; biyometrik veri cihazdan çıkmaz"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Telefonunda tutulanlar",
+     "ic": [
+      "Uygulama hızlı açılsın diye oturum anahtarın, ayarların ve kadro verileri telefonunda saklanır. Çıkış yapınca oturum anahtarı, uygulamayı silince hepsi telefondan kalkar. Site çerez kullanmaz."
+     ]
+    },
+    {
+     "ad": "Hesabını silince ne olur?",
+     "ic": [
+      "**Profil → Hesabımı sil** adımıyla hesabın hemen silinir. Ayrıntılar **Veri Saklama ve Silme** metnindedir."
+     ]
+    },
+    {
+     "ad": "Çocuklar",
+     "ic": [
+      "Uygulama 18 yaşından küçükler için değildir. 18 yaşından küçük birine ait hesap fark edersek kapatır, verilerini sileriz."
+     ]
+    },
+    {
+     "ad": "Değişiklikler ve iletişim",
+     "ic": [
+      "Önemli bir değişiklikte uygulama içinden haber veririz. Soruların için: kpsstercihrobotuhelp@gmail.com"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pro",
+   "ad": "Pro Üyelik ve Ön Bilgilendirme",
+   "kisa": "Paketler, fiyat, yenilenme, iptal, cayma ve iade",
+   "tarih": "30 Aralık 2026",
+   "ozet": [
+    "Tercih dönemi paketi tek ödemedir, yenilenmez. Aylık ve yıllık üyelik, iptal etmezsen yenilenir.",
+    "İstediğin zaman mağaza ayarlarından iptal edebilirsin; Pro, ödediğin sürenin sonuna kadar açık kalır.",
+    "Ödemeyi Apple ya da Google alır; iade isteğini mağaza değerlendirir.",
+    "Tahminler yerleşme garantisi vermez."
+   ],
+   "bolumler": [
+    {
+     "ad": "Hizmeti sunan",
+     "ic": [
+      {
+       "ad": "Bilgiler",
+       "satir": [
+        [
+         "Ad",
+         "Hasan Artan (geliştirici ve yayıncı)"
+        ],
+        [
+         "E-posta",
+         "kpsstercihrobotuhelp@gmail.com"
+        ],
+        [
+         "Uygulama",
+         "KPSS Atama & Tercih Robotu (kısaca “Tercih Robotu”)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Pro ile ne satın alırsın?",
+     "ic": [
+      "Dijital bir hizmet satın alırsın; fiziksel teslimat yoktur. Bütün paketlerde aynı özellikler açılır: her tercihinin yerleşme şansı, gerçek ölçekte simülasyon, taban puan tahmini, kadro rekabeti, canlı tercih haritası, puan yığılması, merkezi atama simülasyonu, sana uygun ilan bildirimi, son gün hatırlatması ve altın KP-55.",
+      "Pro, uygulamanın desteklenen güncel iOS ve Android sürümlerinde, internet bağlantısıyla çalışır."
+     ]
+    },
+    {
+     "ad": "Paketler ve süreleri",
+     "ic": [
+      {
+       "ad": "Paketler",
+       "satir": [
+        [
+         "Tercih dönemi paketi",
+         "Tek ödeme. Yalnızca bir yerleştirmenin tercihleri açıkken satılır. Pro, o dönemin sonuçlarının açıklandığı günün sonunda kapanır; sonuçlar tercihlerin bitiminden sonraki 60 gün içinde açıklanmazsa bu sürenin sonunda biter. **Otomatik yenilenmez**"
+        ],
+        [
+         "Aylık üyelik",
+         "Bir ay sürer, iptal etmezsen her ay yenilenir"
+        ],
+        [
+         "Yıllık üyelik",
+         "Bir yıl sürer, iptal etmezsen her yıl yenilenir"
+        ]
+       ]
+      },
+      "Şu anda ücretsiz deneme sunulmuyor."
+     ]
+    },
+    {
+     "ad": "Fiyat ve ödeme",
+     "ic": [
+      "Vergiler dahil güncel fiyat, satın alma düğmesinde ve mağazanın ödeme ekranında gösterilir. Ödemeyi onayladığında tutar Apple ya da Google hesabından alınır; kart bilgilerin bize ulaşmaz. Fatura ya da makbuz mağaza tarafından gönderilir.",
+      "Uygulamada gösterilen “indirim” ve “kazanç” tutarları, yıllık fiyatın on iki aylık ödemenin toplamıyla karşılaştırılmasıdır."
+     ]
+    },
+    {
+     "ad": "Pro ne zaman açılır?",
+     "ic": [
+      "Ödeme onaylanınca Pro hesabında hemen açılır. Açılmazsa Pro sayfasındaki **Satın alımları geri yükle**’ye dokun ya da bize yaz."
+     ]
+    },
+    {
+     "ad": "Yenileme ve iptal",
+     "ic": [
+      "Aylık ve yıllık üyelik, süresi bitmeden **en az 24 saat önce** iptal edilmezse aynı süre için güncel fiyatla otomatik yenilenir. Fiyat artarsa mağaza seni önceden bilgilendirir, gerektiğinde onayını ister.",
+      {
+       "ad": "İstediğin zaman iptal",
+       "satir": [
+        [
+         "iPhone / iPad",
+         "Ayarlar → Apple Hesabı (en üstteki adın) → Abonelikler → Tercih Robotu → Aboneliği İptal Et"
+        ],
+        [
+         "Android",
+         "Google Play → Profil resmin → Ödemeler ve abonelikler → Abonelikler → Tercih Robotu → Aboneliği iptal et"
+        ]
+       ]
+      },
+      "İptal edince yeni ödeme alınmaz; Pro, ödediğin sürenin sonuna kadar açık kalır. **Uygulamayı ya da hesabını silmek aboneliği iptal etmez.**"
+     ]
+    },
+    {
+     "ad": "Cayma hakkı ve iade",
+     "ic": [
+      "Mesafeli sözleşmelerde tüketicinin kural olarak 14 gün içinde cayma hakkı vardır. Mesafeli Sözleşmeler Yönetmeliği’nin 15. maddesi, elektronik ortamda anında ifa edilen hizmetler ve tüketicinin onayıyla cayma süresi dolmadan ifasına başlanan hizmetler için istisna öngörür. Pro, ödemeyle birlikte anında açılan dijital bir hizmet olduğundan bu istisna kapsamında değerlendirilebilir.",
+      "Buna rağmen iade isteyebilirsin. Ödeme mağaza üzerinden alındığı için başvuruyu mağazaya yaparsın:",
+      {
+       "liste": [
+        "**Apple:** reportaproblem.apple.com",
+        "**Google Play:** play.google.com → Ödemeler ve abonelikler → Bütçe ve geçmiş"
+       ]
+      },
+      "Pro bizim hatamız yüzünden açılmadıysa ya da çalışmadıysa bize yaz; çözer, gerekirse iade başvurunda sana yardımcı oluruz. Ayıplı hizmete ilişkin yasal hakların saklıdır."
+     ]
+    },
+    {
+     "ad": "Hediye üyelik",
+     "ic": [
+      "Tarafımızdan ücretsiz verilen Pro üyelikleri süre sonunda kendiliğinden biter, ücret alınmaz."
+     ]
+    },
+    {
+     "ad": "Şikâyet ve başvuru",
+     "ic": [
+      "Önce kpsstercihrobotuhelp@gmail.com adresine ya da uygulamadaki destek bölümüne yazabilirsin. Uyuşmazlık sürerse parasal sınırlara göre Tüketici Hakem Heyeti’ne ya da Tüketici Mahkemesi’ne başvurabilirsin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "ad": "Topluluk Kuralları",
+   "kisa": "Meslektaş sohbetinde uyulması gerekenler",
+   "tarih": "30 Aralık 2026",
+   "ozet": [
+    "Saygılı ol; hakaret, tehdit ve ayrımcılık yasak.",
+    "Kendinin ya da başkasının kişisel bilgilerini paylaşma.",
+    "Reklam, satış ve dolandırıcılık yasak.",
+    "Kural dışı mesajı şikâyet et; inceleyip gerekeni yaparız."
+   ],
+   "bolumler": [
+    {
+     "ad": "Neden kurallar var?",
+     "ic": [
+      "Sohbet odaları aynı mesleği seçen adayların bilgi paylaşması içindir. Herkesin rahatça yazabilmesi için bu kurallara uyman gerekir."
+     ]
+    },
+    {
+     "ad": "İzin verilmeyenler",
+     "ic": [
+      {
+       "liste": [
+        "Hakaret, küfür, tehdit, taciz, aşağılama; cinsiyet, köken, inanç, engellilik gibi nedenlerle ayrımcılık,",
+        "telefon, adres, T.C. kimlik numarası, banka bilgisi gibi kişisel bilgileri paylaşmak,",
+        "başkasının kimliğine bürünmek, sahte belge ya da puan paylaşmak,",
+        "reklam, satış, para isteme, “kadro ayarlama” gibi vaatler ve dolandırıcılık,",
+        "cinsel, şiddet içeren ya da suça teşvik eden içerik,",
+        "bilerek yanlış bilgi yaymak, aynı mesajı tekrar tekrar göndermek,",
+        "sınav sorusu, telifli yayın ya da hukuka aykırı elde edilmiş içerik paylaşmak."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Denetim nasıl yapılır?",
+     "ic": [
+      "Sohbette otomatik bir denetim (Tercih Robotu botu) çalışır; uygunsuz ifadeleri ve kişisel bilgi paylaşımını engelleyebilir. Şikâyet edilen mesajlar yönetici tarafından incelenir; aynı mesaj üç ayrı kişiden şikâyet alırsa inceleme bitene kadar kendiliğinden gizlenir."
+     ]
+    },
+    {
+     "ad": "İhlalde ne olur?",
+     "ic": [
+      {
+       "liste": [
+        "Mesaj engellenir ya da kaldırılır.",
+        "24 saat içinde üç ihlalde sohbette 24 saat susturulursun.",
+        "Ağır ya da tekrarlayan ihlalde sohbetten uzaklaştırılabilir, hesabın kapatılabilir.",
+        "Suç oluşturabilecek durumlar yetkili makamlara bildirilebilir."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Kendini koru",
+     "ic": [
+      "Rahatsız eden bir mesaja uzun basarak **şikâyet edebilir** ya da kişiyi **engelleyebilirsin**. Engellediğin kişinin mesajlarını görmezsin. Kimse senden uygulama adına şifre, para ya da kimlik bilgisi istemez."
+     ]
+    },
+    {
+     "ad": "İtiraz",
+     "ic": [
+      "Hakkında verilen kararı haksız buluyorsan destek bölümünden ya da kpsstercihrobotuhelp@gmail.com adresinden itiraz edebilirsin. İtirazını bir yönetici inceler."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saklama",
+   "ad": "Veri Saklama ve Silme",
+   "kisa": "Neyi ne kadar tutuyoruz, silince ne oluyor",
+   "tarih": "30 Aralık 2026",
+   "ozet": [
+    "Sonuç belgesi inceleme bitince, destek yazışması talep kapanınca silinir.",
+    "Hesabını silince profilin, listen ve mesajların kalıcı olarak silinir.",
+    "Mağaza aboneliğini ayrıca iptal etmelisin."
+   ],
+   "bolumler": [
+    {
+     "ad": "Saklama süreleri",
+     "ic": [
+      {
+       "ad": "Süreler",
+       "satir": [
+        [
+         "Sonuç belgesi",
+         "Onay ya da ret verilene kadar; sonra kalıcı silinir"
+        ],
+        [
+         "Destek yazışması",
+         "Talep kapanana kadar"
+        ],
+        [
+         "Destek fotoğrafı",
+         "Talep kapandıktan sonra en geç 24 saat"
+        ],
+        [
+         "Sildiğin sohbet mesajı",
+         "Metni hemen silinir; yerinde “silindi” bilgisi kalır"
+        ],
+        [
+         "Hesap, profil, tercih, sohbet",
+         "Hesabın açık kaldığı sürece"
+        ],
+        [
+         "Üyelik ve onay kayıtları",
+         "Hesabın açık kaldığı sürece"
+        ],
+        [
+         "Sunucu kayıtları",
+         "Genellikle birkaç gün"
+        ]
+       ]
+      },
+      "Bir uyuşmazlık, resmî soruşturma ya da kanuni saklama yükümlülüğü varsa ilgili veri, yalnızca o amaçla ve gereken süre kadar tutulabilir."
+     ]
+    },
+    {
+     "ad": "Hesabını uygulamadan silme",
+     "ic": [
+      {
+       "liste": [
+        "Uygulamada **Profilim**’i aç.",
+        "En alttaki **Hesabımı sil**’e dokun ve onayla.",
+        "Hesabın hemen silinir; işlem geri alınamaz."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Uygulamaya giremiyorsan",
+     "ic": [
+      "Hesabına kayıtlı e-posta adresinden kpsstercihrobotuhelp@gmail.com adresine “Hesap silme talebi” konulu bir e-posta gönder. En geç 30 gün içinde sileriz ve sana bilgi veririz."
+     ]
+    },
+    {
+     "ad": "Silinenler",
+     "ic": [
+      {
+       "liste": [
+        "E-posta adresin ve Apple ya da Google bağlantın,",
+        "profilin, puanın, tercih listen ve simülasyon sonuçların,",
+        "sohbet mesajların, şikâyet ve engelleme kayıtların,",
+        "destek yazışmaların, varsa belgelerin ve fotoğrafların,",
+        "kaydettiğin ilanlar, bildirim anahtarların, bizdeki üyelik ve onay kayıtların."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Kalanlar",
+     "ic": [
+      {
+       "liste": [
+        "Kimseyle ilişkilendirilemeyen toplam sayılar (örneğin bir kadroyu kaç kişinin yazdığı),",
+        "yönetici işlem kayıtları; hesabınla bağlantısı kesilmiş olarak,",
+        "Apple, Google ve RevenueCat’teki satın alma kayıtları. RevenueCat’teki kaydının silinmesini bizden isteyebilirsin,",
+        "barındırma sağlayıcısının yedekleri; varsa kendi döngüsü içinde kendiliğinden silinir."
+       ]
+      }
+     ]
+    },
+    {
+     "ad": "Silme, yok etme ve anonimleştirme",
+     "ic": [
+      "İşleme sebebi ortadan kalkan verileri kendiliğinden ya da talebin üzerine; veritabanından kalıcı silme, dosyayı depodan kaldırma ya da kimlikle bağlantısını koparma yöntemleriyle ortadan kaldırırız."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "basvuru",
+   "ad": "KVKK Başvurusu",
+   "kisa": "Haklarını nasıl kullanırsın",
+   "tarih": "30 Aralık 2026",
+   "ozet": [
+    "Hesabına kayıtlı e-postadan yazman yeterli.",
+    "En geç 30 gün içinde, ücretsiz yanıtlarız."
+   ],
+   "bolumler": [
+    {
+     "ad": "Nasıl başvurursun?",
+     "ic": [
+      "Hesabına kayıtlı e-posta adresinden **kpsstercihrobotuhelp@gmail.com** adresine, konu satırına “KVKK Başvurusu” yazarak e-posta gönder. Uygulamadaki destek bölümünden de yazabilirsin."
+     ]
+    },
+    {
+     "ad": "Başvurunda neler olmalı?",
+     "ic": [
+      {
+       "liste": [
+        "adın ve soyadın,",
+        "uygulamadaki kullanıcı adın ve kayıtlı e-posta adresin,",
+        "hangi hakkını kullanmak istediğin ve talebin,",
+        "varsa konuyla ilgili bilgi ve belgeler."
+       ]
+      },
+      "Başkasının bilgisini vermemek için kimliğini doğrulamamız gerekebilir. T.C. kimlik kartının fotoğrafını kendiliğinden gönderme; gerekmedikçe istemeyiz."
+     ]
+    },
+    {
+     "ad": "Örnek metin",
+     "ic": [
+      "“Uygulamadaki kullanıcı adım: … Kayıtlı e-postam: … 6698 sayılı Kanun’un 11. maddesi kapsamında, hakkımda işlenen kişisel verilerin neler olduğunu ve kimlere aktarıldığını öğrenmek / … verimin düzeltilmesini / silinmesini talep ediyorum. Adım soyadım: … Tarih: …”"
+     ]
+    },
+    {
+     "ad": "Ne zaman yanıt alırsın?",
+     "ic": [
+      "Talebini niteliğine göre en kısa sürede, en geç **30 gün** içinde ücretsiz sonuçlandırırız. İşlem ayrıca bir maliyet gerektirirse Kurul’un tarifesindeki ücret istenebilir.",
+      "Başvurun reddedilir, yanıtı yetersiz bulur ya da süresinde yanıt alamazsan; yanıtı öğrendiğin tarihten itibaren 30 gün, her hâlde başvuru tarihinden itibaren 60 gün içinde **Kişisel Verileri Koruma Kurulu**’na (kvkk.gov.tr) şikâyet edebilirsin."
+     ]
+    }
+   ]
+  }
+ ]
+}

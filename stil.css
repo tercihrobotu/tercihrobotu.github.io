@@ -14,3 +14,9 @@ ul { padding-left: 20px; margin: 6px 0; }
 a { color: var(--vurgu); }
 .soluk { color: var(--soluk); font-size: 14px; }
 footer { text-align: center; color: var(--soluk); font-size: 13px; padding: 0 16px 32px; }
+.metin section + section { border-top: 1px solid var(--cizgi); margin-top: 20px; }
+.tablo { border: 1px solid var(--cizgi); border-radius: 14px; padding: 12px 16px; margin: 12px 0; }
+h4 { margin: 0 0 6px; font-size: 16px; color: var(--vurgu); }
+dl { margin: 0; }
+dt { font-weight: 600; font-size: 14px; color: var(--soluk); margin-top: 8px; }
+dd { margin: 0; }
