@@ -1,5 +1,5 @@
 {
- "surum": "2026-12-30",
+ "surum": "2026-12-31",
  "onay": "2026-12-30",
  "belgeler": [
   {
@@ -329,7 +329,7 @@
        "satir": [
         [
          "Veri",
-         "Yüklediğin ÖSYM sonuç belgesi ve üzerindeki bilgiler: ad, soyad, puanlar, kapatmadıysan T.C. kimlik numaran"
+         "Yüklediğin ÖSYM sonuç belgesi ve üzerindeki bilgiler: ad, soyad, puanlar. T.C. kimlik numaran ve karekod, 1.1.1 ve sonraki sürümlerde belge gönderilmeden önce telefonunda kapatılır; kapatılamadıysa ya da kapatmadıysan belgedeki numaran da bize ulaşır"
         ],
         [
          "Amaç",
@@ -635,7 +635,9 @@
       "Belgeyi yalnızca puanını doğrulamak için isteriz; çünkü simülasyon ve sıralama ancak gerçek puanlarla anlamlıdır. Yüklemek zorunda değilsin; doğrulamadan da kadroları inceleyebilir, liste yapabilirsin.",
       {
        "liste": [
-        "Yüklemeden önce T.C. kimlik numaranı kapatabilirsin; puan türün ve puanın okunsun yeter.",
+        "Uygulamanın 1.1.1 ve sonraki sürümlerinde belgen telefonunda taranır; T.C. kimlik numaran ve karekod siyah bantla kapatılır. Tarama internete bağlanmadan, yalnızca telefonunda yapılır.",
+        "Göndermeden önce son hâlini görür, istediğin yeri de sen kapatırsın. Bize yalnızca bu yeni görüntü gelir; asıl dosyan telefonunda kalır.",
+        "Tarama her numarayı bulamayabilir. Göndermeden önce kontrol et; puan türün ve puanın okunsun yeter.",
         "Belgeyi yalnızca inceleyen yönetici görür.",
         "Onay ya da ret verilince belge kalıcı olarak silinir, kopyası tutulmaz."
        ]
